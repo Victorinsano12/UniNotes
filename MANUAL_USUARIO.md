@@ -81,7 +81,7 @@ Se abre desde **Mi perfil → Cambiar contraseña**. Pide la contraseña actual 
 **Pasos para iniciar sesión por primera vez**
 1. Escribe tu cédula y, como contraseña, tu misma cédula. Pulsa **Ingresar**.
 2. En **Crea tu contraseña**, escribe una contraseña nueva que cumpla los requisitos y confírmala.
-3. Pulsa **Guardar**. La app te lleva al **Inicio**.
+3. Pulsa **Guardar contraseña**. La app te lleva al **Inicio**.
 
 ---
 
@@ -107,7 +107,7 @@ estudiantes, **programa académico** (se elige de la oferta disponible) y semest
 **Pasos para crear un estudiante**
 1. En **Usuarios**, pulsa **Nuevo usuario**.
 2. Escribe la cédula y el nombre, elige el rol **Estudiante**, el programa y el semestre.
-3. Pulsa **Guardar**. El estudiante entra con su cédula como contraseña y la cambia en su primer ingreso.
+3. Pulsa **Crear usuario**. El estudiante entra con su cédula como contraseña y la cambia en su primer ingreso.
 
 ---
 
@@ -169,12 +169,12 @@ aparecen sugerencias.
 ![Matrículas del estudiante](manual/17_matriculas_estudiante.png)
 
 Al elegir el estudiante se muestra su tarjeta con programa, semestre, créditos usados (máximo 20) y sus
-módulos matriculados. Debajo está el **catálogo** con buscador para agregar módulos, y cada módulo
-matriculado se puede **Retirar** si aún no tiene notas.
+módulos matriculados. Con el botón **Matricular módulo** se abre el catálogo con buscador para agregar módulos, y cada módulo
+matriculado se puede retirar con el ícono **⊖** si aún no tiene notas.
 
 **Pasos para matricular un módulo**
 1. Entra a **Matrículas** y escribe la cédula del estudiante. Toca su nombre.
-2. En el catálogo, busca el módulo y pulsa **Matricular**.
+2. Pulsa **Matricular módulo**, busca el módulo en el catálogo y pulsa **Matricular**.
 3. El módulo pasa a la lista del estudiante y los créditos se actualizan. Si supera 20 créditos o ya lo tiene, la app lo indica.
 
 ---
@@ -199,7 +199,7 @@ hora de inicio, hora de fin y salón. Al editar se puede **Eliminar clase**.
 **Pasos para programar una clase**
 1. Entra a **Programar horarios** y pulsa **+**.
 2. Elige el módulo, el día, las horas y escribe el salón.
-3. Pulsa **Guardar**. Si el salón o el docente ya tienen clase a esa hora, la app muestra el cruce.
+3. Pulsa **Crear clase**. Si el salón o el docente ya tienen clase a esa hora, la app muestra el cruce.
 
 ---
 
@@ -218,7 +218,7 @@ Se abre desde **Inicio → Calificaciones**. Lista los módulos que dicta el doc
 
 Muestra las estadísticas del curso (promedio, aprobados, reprobados y gráfica) y la lista de estudiantes con
 los campos **1.er corte**, **2.º corte** y **3.er corte**. La definitiva se calcula sola. Permite buscar un estudiante
-y **Guardar** las notas.
+y **Guardar notas**.
 
 ### Pantalla 6.3 — Mis estudiantes (Docente)
 ![Mis estudiantes](manual/22_mis_estudiantes.png)
@@ -241,7 +241,7 @@ Se abre tocando un módulo en **Mis notas**. Muestra la nota de cada corte, su p
 **Pasos para registrar notas**
 1. Entra como docente a **Calificaciones** y toca el módulo.
 2. Escribe las notas (de 0.0 a 5.0) en el corte correspondiente de cada estudiante.
-3. Pulsa **Guardar**. El estudiante las verá en **Mis notas**.
+3. Pulsa **Guardar notas**. El estudiante las verá en **Mis notas**.
 
 ---
 
@@ -280,7 +280,7 @@ editar tocando una y eliminarla.
 ### Pantalla 8.2 — Formulario de actividad (Docente)
 ![Formulario de actividad](manual/28_actividad_form.png)
 
-Campos: módulo, título, descripción, tipo y fecha límite (no puede estar en el pasado).
+Campos: tipo (**Tarea**, **Entrega** o **Examen**), módulo, título, descripción, fecha y hora límite (no pueden estar en el pasado).
 
 ### Pantalla 8.3 — Mis actividades (Estudiante)
 ![Mis actividades](manual/29_mis_actividades.png)
@@ -292,7 +292,7 @@ antes de la fecha límite y 15 minutos antes de cada clase.
 **Pasos para publicar una actividad**
 1. Entra como docente a **Actividades** y pulsa **Publicar**.
 2. Elige el módulo, escribe el título, el tipo y la fecha límite.
-3. Pulsa **Guardar**. Los estudiantes del módulo la verán en **Mis actividades**.
+3. Pulsa **Publicar actividad**. Los estudiantes del módulo la verán en **Mis actividades**.
 
 ---
 
@@ -308,7 +308,7 @@ Se abre desde **Inicio → Apuntes**. Lista los apuntes con su módulo y fecha. 
 ### Pantalla 9.2 — Formulario de apunte
 ![Formulario de apunte](manual/31_apunte_form.png)
 
-Campos: título (obligatorio), módulo y contenido.
+Campos: módulo, título (obligatorio) y contenido. Después de crearlo se le pueden agregar hasta 5 fotos.
 
 ### Pantalla 9.3 — Detalle del apunte
 ![Detalle del apunte](manual/32_apunte_detalle.png)
@@ -323,5 +323,5 @@ Se abre tocando una foto. La muestra en pantalla completa y permite pasar a las 
 
 **Pasos para crear un apunte con foto**
 1. Entra a **Apuntes** y pulsa **Nuevo apunte**.
-2. Escribe el título, elige el módulo y escribe el contenido. Pulsa **Guardar**.
+2. Elige el módulo, escribe el título y el contenido. Pulsa **Crear apunte**.
 3. Abre el apunte y, en **Fotos**, pulsa **Cámara** o **Galería**.

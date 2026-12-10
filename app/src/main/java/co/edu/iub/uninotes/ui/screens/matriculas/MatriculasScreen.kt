@@ -355,7 +355,7 @@ private fun ResultadoEstudiante(resultado: MatriculasEstudiante, onRetirar: (Mat
         item { TarjetaEstudiante(resultado) }
         item {
             Text(
-                "Módulos matriculadas (${resultado.matriculas.size})",
+                "Módulos matriculados (${resultado.matriculas.size})",
                 style = MaterialTheme.typography.titleMedium,
                 modifier = Modifier.padding(top = 8.dp)
             )

@@ -62,7 +62,7 @@ data class EstadisticasCurso(
 )
 data class DocenteModulosUiState(
     val modulos: List<ModuloDocente> = emptyList(),
-    val cargando: Boolean = false,
+    val cargando: Boolean = true,
     val error: String? = null
 )
 
@@ -71,7 +71,7 @@ data class MisEstudiantesUiState(
     val moduloId: Int? = null,
     val busqueda: String = "",
     val soloEnRiesgo: Boolean = false,
-    val cargando: Boolean = false,
+    val cargando: Boolean = true,
     val error: String? = null
 ) {
     val filas: List<FilaEstudiante>
