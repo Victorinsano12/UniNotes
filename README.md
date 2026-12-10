@@ -6,7 +6,7 @@ proyecta cuánto necesita para aprobar y guarda apuntes con fotos.
 
 Proyecto final de *Diseño y Desarrollo de Aplicaciones Móviles*.
 
-**Integrantes:** Victor Amaranto · Esteban Gomez
+**Integrantes:** Victor Amaranto - Esteban Gomez
 
 **Backend:** repositorio `UniNotes-backend` (Python + FastAPI + MySQL).
 La app ya viene conectada al backend publicado en https://victortilla.pythonanywhere.com/,
